@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LOCK IN</string>
+    <string name="accessibility_description">Checks the foreground app and selected Shorts/Reels labels locally to enforce your focus blocklist. No screen content is sent anywhere.</string>
+</resources>
