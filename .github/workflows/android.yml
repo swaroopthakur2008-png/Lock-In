@@ -23,16 +23,9 @@ jobs:
           distribution: temurin
           java-version: "17"
       - name: Accept Android SDK licenses
-        run: |
-          python3 - <<'PY'
-          import os
-          import subprocess
-
-          sdkmanager = os.path.join(os.environ["ANDROID_HOME"], "cmdline-tools", "latest", "bin", "sdkmanager")
-          subprocess.run([sdkmanager, "--licenses"], input=b"y\n" * 100, check=True)
-          PY
+        run: python3 .github/scripts/accept_android_licenses.py
       - name: Install Android SDK
-        run: "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0"
+        run: $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Run unit tests and assemble debug APK
         run: ./gradlew --no-daemon testDebugUnitTest assembleDebug
       - uses: actions/upload-artifact@v4
