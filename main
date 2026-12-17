@@ -1,0 +1,11 @@
+Build a complete native Android application called LOCK IN.
+
+Tech stack: Kotlin, Jetpack Compose, Material 3, Gradle, minimum SDK 26.
+
+Design: Premium minimal dark productivity interface, deep charcoal backgrounds, emerald accents, smooth animations, rounded cards and excellent typography.
+
+Features: Dashboard with focus timer, daily statistics and streaks; 25, 45, 60 and 90 minute sessions plus custom durations; whole-app blocking using Android AccessibilityService with explicit user permission; separate YouTube Shorts and Instagram Reels blocking using carefully verified accessibility UI labels and avoiding false positives; website blocking using a local Android VPN-based domain filtering service with explicit VPN consent; custom app and website blocklists; strict focus mode with deliberate session-ending controls; session history; onboarding explaining permissions; no accounts, ads, analytics tracking or paid APIs.
+
+Technical requirements: Separate maintainable Kotlin classes; persist settings and session state; handle service interruptions and lifecycle correctly; never claim blocking is active when permissions are missing; never transmit browsing history or accessibility content to a server; clearly explain limitations and permission revocation; do not claim strict mode is impossible to bypass; include meaningful tests and error handling; GitHub Actions debug APK workflow; README with installation and testing instructions.
+
+Test the Gradle build and fix compilation errors. Do not present fake features as complete. Document anything that cannot be implemented reliably. Create a new branch and open a pull request against main. Do not directly overwrite main.
